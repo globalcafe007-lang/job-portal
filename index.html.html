@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Government & Private Job Listings</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Job<span class="logo-highlight">Portal</span></span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#jobs" class="nav-link">Find Jobs</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Job Types <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#government" class="dropdown-item">Government Jobs</a>
+                        <a href="#private" class="dropdown-item">Private Jobs</a>
+                        <a href="#local" class="dropdown-item">Local Jobs</a>
+                        <a href="#remote" class="dropdown-item">Remote Jobs</a>
+                    </div>
+                </div>
+                <a href="membership-plans.html" class="nav-link">Membership</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find Your <span class="highlight">Dream Job</span> Today</h1>
+                <p>Thousands of government, private, and local job opportunities</p>
+                
+                <div class="search-container">
+                    <form class="search-form" id="jobSearchForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Job title or keywords">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="City or remote">
+                            </div>
+                            <div class="form-group">
+                                <select>
+                                    <option>All Categories</option>
+                                    <option>Government</option>
+                                    <option>Private</option>
+                                    <option>Local</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-search"></i> Search
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="quick-filters">
+                        <span>Popular:</span>
+                        <a href="#" class="filter-tag">SSC</a>
+                        <a href="#" class="filter-tag">Bank PO</a>
+                        <a href="#" class="filter-tag">IT Jobs</a>
+                        <a href="#" class="filter-tag">Teaching</a>
+                        <a href="#" class="filter-tag">Remote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <i class="fas fa-landmark"></i>
+                    <h3>Government Jobs</h3>
+                    <p>SSC, UPSC, Banking, PSUs</p>
+                    <span class="count">1,250+ Jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Private Sector</h3>
+                    <p>IT, Marketing, Finance, HR</p>
+                    <span class="count">3,400+ Jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Local Jobs</h3>
+                    <p>Jobs near your location</p>
+                    <span class="count">850+ Jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Work From Home</h3>
+                    <p>Remote opportunities</p>
+                    <span class="count">720+ Jobs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="featured-jobs" id="jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Job Openings</h2>
+                <a href="#all-jobs" class="view-all">View All Jobs →</a>
+            </div>
+            
+            <div class="jobs-grid" id="jobsContainer">
+                <!-- Jobs loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Preview -->
+    <section class="membership-preview">
+        <div class="container">
+            <h2>Unlock Premium Features</h2>
+            <p>Upgrade your job search experience</p>
+            
+            <div class="plan-cards">
+                <div class="plan-card">
+                    <h3>Free</h3>
+                    <div class="price">₹0<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 5 Applications/month</li>
+                        <li><i class="fas fa-check"></i> Basic Search</li>
+                        <li><i class="fas fa-times"></i> Priority Applications</li>
+                        <li><i class="fas fa-times"></i> Resume Highlight</li>
+                    </ul>
+                    <a href="register.html" class="btn btn-outline">Get Started</a>
+                </div>
+                
+                <div class="plan-card popular">
+                    <div class="badge">Most Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">₹299<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Unlimited Applications</li>
+                        <li><i class="fas fa-check"></i> Advanced Filters</li>
+                        <li><i class="fas fa-check"></i> Priority Applications</li>
+                        <li><i class="fas fa-check"></i> Resume Highlight</li>
+                    </ul>
+                    <a href="membership-plans.html" class="btn btn-primary">Upgrade Now</a>
+                </div>
+                
+                <div class="plan-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">₹799<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Everything in Premium</li>
+                        <li><i class="fas fa-check"></i> Career Counseling</li>
+                        <li><i class="fas fa-check"></i> Interview Prep</li>
+                        <li><i class="fas fa-check"></i> Dedicated Support</li>
+                    </ul>
+                    <a href="membership-plans.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>JobPortal</h3>
+                    <p>Your gateway to thousands of job opportunities across India.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#jobs">Browse Jobs</a></li>
+                        <li><a href="membership-plans.html">Membership</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Job Types</h4>
+                    <ul>
+                        <li><a href="#government">Government Jobs</a></li>
+                        <li><a href="#private">Private Jobs</a></li>
+                        <li><a href="#local">Local Jobs</a></li>
+                        <li><a href="#remote">Remote Jobs</a></li>
+                        <li><a href="#part-time">Part-time Jobs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> support@jobportal.com</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mumbai, India</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 JobPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

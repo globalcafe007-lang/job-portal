@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Plans - JobPortal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/membership.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Job<span class="logo-highlight">Portal</span></span>
+                </a>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#jobs" class="nav-link">Find Jobs</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="membership-plans.html" class="nav-link active">Membership</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="dashboard.html" class="btn btn-outline">Dashboard</a>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="membership-hero">
+        <div class="container">
+            <h1>Choose Your Plan</h1>
+            <p>Upgrade your job search experience with premium features</p>
+        </div>
+    </section>
+    
+    <section class="plans-section">
+        <div class="container">
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <h3>Free</h3>
+                    <div class="price">₹0<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 5 Job Applications/month</li>
+                        <li><i class="fas fa-check"></i> Basic Job Search</li>
+                        <li><i class="fas fa-times"></i> Priority Applications</li>
+                        <li><i class="fas fa-times"></i> Resume Highlight</li>
+                        <li><i class="fas fa-times"></i> Government Job Alerts</li>
+                    </ul>
+                    <button class="btn btn-outline" disabled>Current Plan</button>
+                </div>
+                
+                <div class="plan-card popular">
+                    <div class="badge">Most Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">₹299<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Unlimited Applications</li>
+                        <li><i class="fas fa-check"></i> Advanced Search Filters</li>
+                        <li><i class="fas fa-check"></i> Priority Applications</li>
+                        <li><i class="fas fa-check"></i> Resume Highlight</li>
+                        <li><i class="fas fa-check"></i> Government Job Alerts</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectPlan('premium')">Upgrade Now</button>
+                </div>
+                
+                <div class="plan-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">₹799<span>/month</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Everything in Premium</li>
+                        <li><i class="fas fa-check"></i> Career Counseling</li>
+                        <li><i class="fas fa-check"></i> Interview Preparation</li>
+                        <li><i class="fas fa-check"></i> Dedicated Support</li>
+                        <li><i class="fas fa-check"></i> Early Access to Jobs</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="selectPlan('enterprise')">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="js/membership.js"></script>
+</body>
+</html>
